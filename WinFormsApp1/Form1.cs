@@ -1,3 +1,11 @@
+ * Colegio Técnico Antônio Teixeira Fernandes (Univap)
+ * Curso Técnico em Informática - Data de Entrega: 28/04/2026
+ * Autores do Projeto: Mateus Ricardo dos Santos 
+ *   
+ * Turma: 3J
+ * Atividade Proposta em aula
+ * 
+ * ******************************************************************/
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
