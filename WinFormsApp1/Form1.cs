@@ -1,6 +1,6 @@
  * Colegio Técnico Antônio Teixeira Fernandes (Univap)
  * Curso Técnico em Informática - Data de Entrega: 28/04/2026
- * Autores do Projeto: Mateus Ricardo dos Santos 
+ * Autores do Projeto: Guilherme Cordeiro Cândido 
  *   
  * Turma: 3J
  * Atividade Proposta em aula
